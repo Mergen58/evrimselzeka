@@ -1,2 +1,2 @@
 # evrimselzeka
-Yapay zeka ile evrim denemesi
+Bu projede yapay zeka ile insanlığın ilk evrimini simüle etmeye çalışıyoruz
