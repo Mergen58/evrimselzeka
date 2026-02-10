@@ -1,0 +1,200 @@
+{"input": "enerji:22 açlık:26 susuzluk:38 sıcaklık:25 sağlık:75 çevre:karanlık", "output": "dinlenmeliyim"}
+{"input": "enerji:85 açlık:17 susuzluk:70 sıcaklık:8 sağlık:85 çevre:yağmurlu", "output": "üşüyorum ısınmalıyım"}
+{"input": "enerji:71 açlık:43 susuzluk:43 sıcaklık:36 sağlık:82 çevre:sıcak", "output": "çok sıcak gölgeye gitmeliyim"}
+{"input": "enerji:37 açlık:39 susuzluk:37 sıcaklık:9 sağlık:66 çevre:soğuk", "output": "üşüyorum ısınmalıyım, kendimi zayıf hissediyorum iyileşmeliyim"}
+{"input": "enerji:69 açlık:31 susuzluk:23 sıcaklık:9 sağlık:72 çevre:yağmurlu", "output": "üşüyorum ısınmalıyım"}
+{"input": "enerji:94 açlık:89 susuzluk:64 sıcaklık:-4 sağlık:90 çevre:yağmurlu", "output": "yemek bulmam gerek, üşüyorum ısınmalıyım"}
+{"input": "enerji:23 açlık:21 susuzluk:15 sıcaklık:31 sağlık:56 çevre:rüzgarlı", "output": "dinlenmeliyim, kendimi zayıf hissediyorum iyileşmeliyim"}
+{"input": "enerji:29 açlık:52 susuzluk:16 sıcaklık:34 sağlık:64 çevre:sessiz", "output": "dinlenmeliyim, kendimi zayıf hissediyorum iyileşmeliyim"}
+{"input": "enerji:35 açlık:18 susuzluk:84 sıcaklık:14 sağlık:67 çevre:açık alan", "output": "su aramalıyım, kendimi zayıf hissediyorum iyileşmeliyim, burada güvende hissediyorum"}
+{"input": "enerji:59 açlık:33 susuzluk:64 sıcaklık:9 sağlık:52 çevre:soğuk", "output": "üşüyorum ısınmalıyım, kendimi zayıf hissediyorum iyileşmeliyim"}
+{"input": "enerji:30 açlık:95 susuzluk:13 sıcaklık:28 sağlık:73 çevre:açık alan", "output": "yemek bulmam gerek"}
+{"input": "enerji:12 açlık:35 susuzluk:94 sıcaklık:37 sağlık:80 çevre:yağmurlu", "output": "su aramalıyım, dinlenmeliyim, çok sıcak gölgeye gitmeliyim"}
+{"input": "enerji:7 açlık:99 susuzluk:51 sıcaklık:21 sağlık:60 çevre:karanlık", "output": "yemek bulmam gerek, dinlenmeliyim, kendimi zayıf hissediyorum iyileşmeliyim"}
+{"input": "enerji:33 açlık:37 susuzluk:39 sıcaklık:27 sağlık:78 çevre:sıcak", "output": "her şey normal görünüyor etrafı incelemeliyim"}
+{"input": "enerji:52 açlık:5 susuzluk:83 sıcaklık:5 sağlık:60 çevre:rüzgarlı", "output": "su aramalıyım, üşüyorum ısınmalıyım, kendimi zayıf hissediyorum iyileşmeliyim"}
+{"input": "enerji:72 açlık:34 susuzluk:58 sıcaklık:38 sağlık:56 çevre:sıcak", "output": "çok sıcak gölgeye gitmeliyim, kendimi zayıf hissediyorum iyileşmeliyim"}
+{"input": "enerji:45 açlık:99 susuzluk:46 sıcaklık:17 sağlık:88 çevre:açık alan", "output": "yemek bulmam gerek, burada güvende hissediyorum"}
+{"input": "enerji:20 açlık:89 susuzluk:28 sıcaklık:-2 sağlık:73 çevre:sessiz", "output": "yemek bulmam gerek, dinlenmeliyim, üşüyorum ısınmalıyım"}
+{"input": "enerji:85 açlık:49 susuzluk:43 sıcaklık:24 sağlık:65 çevre:sessiz", "output": "kendimi zayıf hissediyorum iyileşmeliyim"}
+{"input": "enerji:33 açlık:61 susuzluk:18 sıcaklık:20 sağlık:57 çevre:sıcak", "output": "kendimi zayıf hissediyorum iyileşmeliyim"}
+{"input": "enerji:33 açlık:11 susuzluk:56 sıcaklık:32 sağlık:67 çevre:karanlık", "output": "kendimi zayıf hissediyorum iyileşmeliyim, biraz korkuyorum dikkatli olmalıyım"}
+{"input": "enerji:61 açlık:75 susuzluk:46 sıcaklık:20 sağlık:100 çevre:karanlık", "output": "yemek bulmam gerek"}
+{"input": "enerji:6 açlık:90 susuzluk:30 sıcaklık:33 sağlık:96 çevre:yağmurlu", "output": "yemek bulmam gerek, dinlenmeliyim"}
+{"input": "enerji:16 açlık:68 susuzluk:14 sıcaklık:26 sağlık:77 çevre:sıcak", "output": "dinlenmeliyim"}
+{"input": "enerji:63 açlık:64 susuzluk:4 sıcaklık:21 sağlık:77 çevre:soğuk", "output": "her şey normal görünüyor etrafı incelemeliyim"}
+{"input": "enerji:78 açlık:73 susuzluk:60 sıcaklık:-1 sağlık:78 çevre:sessiz", "output": "yemek bulmam gerek, üşüyorum ısınmalıyım"}
+{"input": "enerji:21 açlık:10 susuzluk:98 sıcaklık:14 sağlık:88 çevre:karanlık", "output": "su aramalıyım, dinlenmeliyim, biraz korkuyorum dikkatli olmalıyım"}
+{"input": "enerji:41 açlık:51 susuzluk:9 sıcaklık:14 sağlık:81 çevre:karanlık", "output": "biraz korkuyorum dikkatli olmalıyım"}
+{"input": "enerji:9 açlık:11 susuzluk:81 sıcaklık:36 sağlık:79 çevre:rüzgarlı", "output": "su aramalıyım, dinlenmeliyim, çok sıcak gölgeye gitmeliyim"}
+{"input": "enerji:57 açlık:32 susuzluk:48 sıcaklık:29 sağlık:54 çevre:karanlık", "output": "kendimi zayıf hissediyorum iyileşmeliyim, biraz korkuyorum dikkatli olmalıyım"}
+{"input": "enerji:10 açlık:15 susuzluk:87 sıcaklık:14 sağlık:87 çevre:açık alan", "output": "su aramalıyım, dinlenmeliyim"}
+{"input": "enerji:28 açlık:11 susuzluk:28 sıcaklık:-2 sağlık:94 çevre:yağmurlu", "output": "dinlenmeliyim, üşüyorum ısınmalıyım"}
+{"input": "enerji:16 açlık:63 susuzluk:25 sıcaklık:16 sağlık:85 çevre:sıcak", "output": "dinlenmeliyim"}
+{"input": "enerji:19 açlık:39 susuzluk:24 sıcaklık:21 sağlık:58 çevre:ormanlık", "output": "dinlenmeliyim, kendimi zayıf hissediyorum iyileşmeliyim"}
+{"input": "enerji:25 açlık:83 susuzluk:90 sıcaklık:7 sağlık:96 çevre:karanlık", "output": "yemek bulmam gerek, su aramalıyım, dinlenmeliyim, üşüyorum ısınmalıyım"}
+{"input": "enerji:83 açlık:16 susuzluk:14 sıcaklık:-3 sağlık:59 çevre:sessiz", "output": "üşüyorum ısınmalıyım, kendimi zayıf hissediyorum iyileşmeliyim"}
+{"input": "enerji:93 açlık:81 susuzluk:97 sıcaklık:0 sağlık:57 çevre:açık alan", "output": "yemek bulmam gerek, su aramalıyım, üşüyorum ısınmalıyım, kendimi zayıf hissediyorum iyileşmeliyim"}
+{"input": "enerji:82 açlık:50 susuzluk:99 sıcaklık:18 sağlık:60 çevre:açık alan", "output": "su aramalıyım, kendimi zayıf hissediyorum iyileşmeliyim"}
+{"input": "enerji:70 açlık:79 susuzluk:66 sıcaklık:3 sağlık:77 çevre:sıcak", "output": "yemek bulmam gerek, üşüyorum ısınmalıyım"}
+{"input": "enerji:77 açlık:85 susuzluk:64 sıcaklık:8 sağlık:84 çevre:açık alan", "output": "yemek bulmam gerek, üşüyorum ısınmalıyım"}
+{"input": "enerji:27 açlık:66 susuzluk:64 sıcaklık:25 sağlık:88 çevre:açık alan", "output": "dinlenmeliyim, burada güvende hissediyorum"}
+{"input": "enerji:58 açlık:19 susuzluk:32 sıcaklık:4 sağlık:67 çevre:sıcak", "output": "üşüyorum ısınmalıyım, kendimi zayıf hissediyorum iyileşmeliyim"}
+{"input": "enerji:67 açlık:43 susuzluk:22 sıcaklık:0 sağlık:60 çevre:sessiz", "output": "üşüyorum ısınmalıyım, kendimi zayıf hissediyorum iyileşmeliyim"}
+{"input": "enerji:87 açlık:10 susuzluk:92 sıcaklık:-2 sağlık:79 çevre:açık alan", "output": "su aramalıyım, üşüyorum ısınmalıyım"}
+{"input": "enerji:70 açlık:99 susuzluk:13 sıcaklık:31 sağlık:60 çevre:ormanlık", "output": "yemek bulmam gerek, kendimi zayıf hissediyorum iyileşmeliyim"}
+{"input": "enerji:81 açlık:14 susuzluk:91 sıcaklık:14 sağlık:53 çevre:sessiz", "output": "su aramalıyım, kendimi zayıf hissediyorum iyileşmeliyim"}
+{"input": "enerji:85 açlık:49 susuzluk:89 sıcaklık:19 sağlık:66 çevre:rüzgarlı", "output": "su aramalıyım, kendimi zayıf hissediyorum iyileşmeliyim"}
+{"input": "enerji:78 açlık:90 susuzluk:79 sıcaklık:9 sağlık:83 çevre:ormanlık", "output": "yemek bulmam gerek, su aramalıyım, üşüyorum ısınmalıyım, biraz korkuyorum dikkatli olmalıyım"}
+{"input": "enerji:18 açlık:58 susuzluk:53 sıcaklık:9 sağlık:71 çevre:sessiz", "output": "dinlenmeliyim, üşüyorum ısınmalıyım"}
+{"input": "enerji:40 açlık:72 susuzluk:56 sıcaklık:35 sağlık:93 çevre:sıcak", "output": "yemek bulmam gerek"}
+{"input": "enerji:85 açlık:94 susuzluk:67 sıcaklık:11 sağlık:76 çevre:açık alan", "output": "yemek bulmam gerek"}
+{"input": "enerji:28 açlık:70 susuzluk:11 sıcaklık:9 sağlık:74 çevre:soğuk", "output": "dinlenmeliyim, üşüyorum ısınmalıyım"}
+{"input": "enerji:59 açlık:97 susuzluk:73 sıcaklık:9 sağlık:55 çevre:açık alan", "output": "yemek bulmam gerek, su aramalıyım, üşüyorum ısınmalıyım, kendimi zayıf hissediyorum iyileşmeliyim, burada güvende hissediyorum"}
+{"input": "enerji:12 açlık:19 susuzluk:76 sıcaklık:17 sağlık:72 çevre:rüzgarlı", "output": "su aramalıyım, dinlenmeliyim"}
+{"input": "enerji:5 açlık:69 susuzluk:49 sıcaklık:24 sağlık:69 çevre:soğuk", "output": "dinlenmeliyim, kendimi zayıf hissediyorum iyileşmeliyim"}
+{"input": "enerji:69 açlık:85 susuzluk:60 sıcaklık:8 sağlık:59 çevre:rüzgarlı", "output": "yemek bulmam gerek, üşüyorum ısınmalıyım, kendimi zayıf hissediyorum iyileşmeliyim"}
+{"input": "enerji:65 açlık:99 susuzluk:27 sıcaklık:23 sağlık:75 çevre:sıcak", "output": "yemek bulmam gerek"}
+{"input": "enerji:68 açlık:7 susuzluk:69 sıcaklık:37 sağlık:80 çevre:soğuk", "output": "çok sıcak gölgeye gitmeliyim"}
+{"input": "enerji:96 açlık:33 susuzluk:19 sıcaklık:29 sağlık:59 çevre:soğuk", "output": "kendimi zayıf hissediyorum iyileşmeliyim"}
+{"input": "enerji:89 açlık:53 susuzluk:31 sıcaklık:16 sağlık:63 çevre:karanlık", "output": "kendimi zayıf hissediyorum iyileşmeliyim"}
+{"input": "enerji:99 açlık:85 susuzluk:49 sıcaklık:25 sağlık:80 çevre:sıcak", "output": "yemek bulmam gerek"}
+{"input": "enerji:98 açlık:47 susuzluk:59 sıcaklık:29 sağlık:55 çevre:yağmurlu", "output": "kendimi zayıf hissediyorum iyileşmeliyim"}
+{"input": "enerji:16 açlık:27 susuzluk:100 sıcaklık:15 sağlık:67 çevre:ormanlık", "output": "su aramalıyım, dinlenmeliyim, kendimi zayıf hissediyorum iyileşmeliyim"}
+{"input": "enerji:54 açlık:39 susuzluk:40 sıcaklık:36 sağlık:56 çevre:yağmurlu", "output": "çok sıcak gölgeye gitmeliyim, kendimi zayıf hissediyorum iyileşmeliyim"}
+{"input": "enerji:11 açlık:34 susuzluk:12 sıcaklık:21 sağlık:87 çevre:açık alan", "output": "dinlenmeliyim"}
+{"input": "enerji:67 açlık:4 susuzluk:78 sıcaklık:21 sağlık:52 çevre:sıcak", "output": "su aramalıyım, kendimi zayıf hissediyorum iyileşmeliyim"}
+{"input": "enerji:28 açlık:29 susuzluk:81 sıcaklık:18 sağlık:85 çevre:karanlık", "output": "su aramalıyım, dinlenmeliyim"}
+{"input": "enerji:25 açlık:24 susuzluk:51 sıcaklık:21 sağlık:95 çevre:sıcak", "output": "dinlenmeliyim"}
+{"input": "enerji:82 açlık:0 susuzluk:77 sıcaklık:2 sağlık:63 çevre:karanlık", "output": "su aramalıyım, üşüyorum ısınmalıyım, kendimi zayıf hissediyorum iyileşmeliyim"}
+{"input": "enerji:98 açlık:67 susuzluk:72 sıcaklık:28 sağlık:79 çevre:yağmurlu", "output": "su aramalıyım"}
+{"input": "enerji:76 açlık:80 susuzluk:100 sıcaklık:17 sağlık:95 çevre:yağmurlu", "output": "yemek bulmam gerek, su aramalıyım"}
+{"input": "enerji:9 açlık:38 susuzluk:13 sıcaklık:31 sağlık:74 çevre:sessiz", "output": "dinlenmeliyim"}
+{"input": "enerji:2 açlık:35 susuzluk:23 sıcaklık:40 sağlık:93 çevre:soğuk", "output": "dinlenmeliyim, çok sıcak gölgeye gitmeliyim"}
+{"input": "enerji:68 açlık:16 susuzluk:59 sıcaklık:15 sağlık:78 çevre:karanlık", "output": "her şey normal görünüyor etrafı incelemeliyim"}
+{"input": "enerji:99 açlık:82 susuzluk:16 sıcaklık:6 sağlık:72 çevre:açık alan", "output": "yemek bulmam gerek, üşüyorum ısınmalıyım"}
+{"input": "enerji:11 açlık:99 susuzluk:54 sıcaklık:21 sağlık:68 çevre:açık alan", "output": "yemek bulmam gerek, dinlenmeliyim, kendimi zayıf hissediyorum iyileşmeliyim, burada güvende hissediyorum"}
+{"input": "enerji:26 açlık:45 susuzluk:33 sıcaklık:18 sağlık:78 çevre:karanlık", "output": "dinlenmeliyim"}
+{"input": "enerji:85 açlık:86 susuzluk:94 sıcaklık:14 sağlık:91 çevre:rüzgarlı", "output": "yemek bulmam gerek, su aramalıyım"}
+{"input": "enerji:9 açlık:48 susuzluk:11 sıcaklık:23 sağlık:59 çevre:yağmurlu", "output": "dinlenmeliyim, kendimi zayıf hissediyorum iyileşmeliyim"}
+{"input": "enerji:60 açlık:30 susuzluk:92 sıcaklık:2 sağlık:80 çevre:yağmurlu", "output": "su aramalıyım, üşüyorum ısınmalıyım"}
+{"input": "enerji:93 açlık:53 susuzluk:81 sıcaklık:0 sağlık:82 çevre:ormanlık", "output": "su aramalıyım, üşüyorum ısınmalıyım, biraz korkuyorum dikkatli olmalıyım"}
+{"input": "enerji:18 açlık:27 susuzluk:19 sıcaklık:-5 sağlık:54 çevre:ormanlık", "output": "dinlenmeliyim, üşüyorum ısınmalıyım, kendimi zayıf hissediyorum iyileşmeliyim, biraz korkuyorum dikkatli olmalıyım"}
+{"input": "enerji:45 açlık:78 susuzluk:77 sıcaklık:39 sağlık:54 çevre:rüzgarlı", "output": "yemek bulmam gerek, su aramalıyım, çok sıcak gölgeye gitmeliyim, kendimi zayıf hissediyorum iyileşmeliyim"}
+{"input": "enerji:86 açlık:21 susuzluk:7 sıcaklık:39 sağlık:82 çevre:sıcak", "output": "çok sıcak gölgeye gitmeliyim"}
+{"input": "enerji:17 açlık:26 susuzluk:90 sıcaklık:21 sağlık:84 çevre:ormanlık", "output": "su aramalıyım, dinlenmeliyim, biraz korkuyorum dikkatli olmalıyım"}
+{"input": "enerji:93 açlık:66 susuzluk:46 sıcaklık:25 sağlık:61 çevre:yağmurlu", "output": "kendimi zayıf hissediyorum iyileşmeliyim"}
+{"input": "enerji:70 açlık:37 susuzluk:9 sıcaklık:-1 sağlık:67 çevre:yağmurlu", "output": "üşüyorum ısınmalıyım, kendimi zayıf hissediyorum iyileşmeliyim"}
+{"input": "enerji:1 açlık:53 susuzluk:82 sıcaklık:3 sağlık:62 çevre:ormanlık", "output": "su aramalıyım, dinlenmeliyim, üşüyorum ısınmalıyım, kendimi zayıf hissediyorum iyileşmeliyim"}
+{"input": "enerji:0 açlık:96 susuzluk:20 sıcaklık:-1 sağlık:70 çevre:karanlık", "output": "yemek bulmam gerek, dinlenmeliyim, üşüyorum ısınmalıyım"}
+{"input": "enerji:11 açlık:14 susuzluk:52 sıcaklık:-5 sağlık:52 çevre:karanlık", "output": "dinlenmeliyim, üşüyorum ısınmalıyım, kendimi zayıf hissediyorum iyileşmeliyim"}
+{"input": "enerji:50 açlık:69 susuzluk:15 sıcaklık:3 sağlık:52 çevre:açık alan", "output": "üşüyorum ısınmalıyım, kendimi zayıf hissediyorum iyileşmeliyim, burada güvende hissediyorum"}
+{"input": "enerji:78 açlık:47 susuzluk:36 sıcaklık:40 sağlık:60 çevre:yağmurlu", "output": "çok sıcak gölgeye gitmeliyim, kendimi zayıf hissediyorum iyileşmeliyim"}
+{"input": "enerji:24 açlık:2 susuzluk:57 sıcaklık:20 sağlık:78 çevre:soğuk", "output": "dinlenmeliyim"}
+{"input": "enerji:25 açlık:54 susuzluk:78 sıcaklık:13 sağlık:68 çevre:açık alan", "output": "su aramalıyım, dinlenmeliyim, kendimi zayıf hissediyorum iyileşmeliyim, burada güvende hissediyorum"}
+{"input": "enerji:83 açlık:98 susuzluk:37 sıcaklık:7 sağlık:81 çevre:sıcak", "output": "yemek bulmam gerek, üşüyorum ısınmalıyım"}
+{"input": "enerji:43 açlık:65 susuzluk:82 sıcaklık:21 sağlık:67 çevre:sessiz", "output": "su aramalıyım, kendimi zayıf hissediyorum iyileşmeliyim"}
+{"input": "enerji:62 açlık:80 susuzluk:18 sıcaklık:10 sağlık:51 çevre:ormanlık", "output": "yemek bulmam gerek, kendimi zayıf hissediyorum iyileşmeliyim, biraz korkuyorum dikkatli olmalıyım"}
+{"input": "enerji:91 açlık:11 susuzluk:34 sıcaklık:8 sağlık:57 çevre:rüzgarlı", "output": "üşüyorum ısınmalıyım, kendimi zayıf hissediyorum iyileşmeliyim"}
+{"input": "enerji:70 açlık:53 susuzluk:4 sıcaklık:1 sağlık:65 çevre:açık alan", "output": "üşüyorum ısınmalıyım, kendimi zayıf hissediyorum iyileşmeliyim, burada güvende hissediyorum"}
+{"input": "enerji:42 açlık:65 susuzluk:31 sıcaklık:9 sağlık:79 çevre:ormanlık", "output": "üşüyorum ısınmalıyım"}
+{"input": "enerji:77 açlık:36 susuzluk:35 sıcaklık:23 sağlık:68 çevre:sessiz", "output": "kendimi zayıf hissediyorum iyileşmeliyim"}
+{"input": "enerji:1 açlık:29 susuzluk:69 sıcaklık:5 sağlık:94 çevre:karanlık", "output": "dinlenmeliyim, üşüyorum ısınmalıyım, biraz korkuyorum dikkatli olmalıyım"}
+{"input": "enerji:75 açlık:72 susuzluk:66 sıcaklık:32 sağlık:79 çevre:yağmurlu", "output": "yemek bulmam gerek"}
+{"input": "enerji:63 açlık:98 susuzluk:83 sıcaklık:22 sağlık:91 çevre:karanlık", "output": "yemek bulmam gerek, su aramalıyım"}
+{"input": "enerji:84 açlık:42 susuzluk:11 sıcaklık:5 sağlık:59 çevre:sıcak", "output": "üşüyorum ısınmalıyım, kendimi zayıf hissediyorum iyileşmeliyim"}
+{"input": "enerji:24 açlık:12 susuzluk:31 sıcaklık:28 sağlık:58 çevre:ormanlık", "output": "dinlenmeliyim, kendimi zayıf hissediyorum iyileşmeliyim, biraz korkuyorum dikkatli olmalıyım"}
+{"input": "enerji:64 açlık:21 susuzluk:20 sıcaklık:-1 sağlık:54 çevre:ormanlık", "output": "üşüyorum ısınmalıyım, kendimi zayıf hissediyorum iyileşmeliyim"}
+{"input": "enerji:38 açlık:24 susuzluk:46 sıcaklık:7 sağlık:60 çevre:rüzgarlı", "output": "üşüyorum ısınmalıyım, kendimi zayıf hissediyorum iyileşmeliyim"}
+{"input": "enerji:42 açlık:6 susuzluk:71 sıcaklık:3 sağlık:87 çevre:karanlık", "output": "su aramalıyım, üşüyorum ısınmalıyım"}
+{"input": "enerji:12 açlık:47 susuzluk:26 sıcaklık:11 sağlık:72 çevre:sıcak", "output": "dinlenmeliyim"}
+{"input": "enerji:97 açlık:90 susuzluk:29 sıcaklık:34 sağlık:87 çevre:sessiz", "output": "yemek bulmam gerek"}
+{"input": "enerji:43 açlık:23 susuzluk:40 sıcaklık:32 sağlık:88 çevre:sessiz", "output": "her şey normal görünüyor etrafı incelemeliyim"}
+{"input": "enerji:73 açlık:32 susuzluk:13 sıcaklık:12 sağlık:63 çevre:sessiz", "output": "kendimi zayıf hissediyorum iyileşmeliyim"}
+{"input": "enerji:87 açlık:11 susuzluk:10 sıcaklık:9 sağlık:66 çevre:karanlık", "output": "üşüyorum ısınmalıyım, kendimi zayıf hissediyorum iyileşmeliyim"}
+{"input": "enerji:0 açlık:75 susuzluk:36 sıcaklık:27 sağlık:61 çevre:sessiz", "output": "yemek bulmam gerek, dinlenmeliyim, kendimi zayıf hissediyorum iyileşmeliyim"}
+{"input": "enerji:40 açlık:94 susuzluk:42 sıcaklık:18 sağlık:92 çevre:soğuk", "output": "yemek bulmam gerek"}
+{"input": "enerji:83 açlık:65 susuzluk:86 sıcaklık:28 sağlık:64 çevre:rüzgarlı", "output": "su aramalıyım, kendimi zayıf hissediyorum iyileşmeliyim"}
+{"input": "enerji:60 açlık:78 susuzluk:25 sıcaklık:24 sağlık:64 çevre:soğuk", "output": "yemek bulmam gerek, kendimi zayıf hissediyorum iyileşmeliyim"}
+{"input": "enerji:85 açlık:56 susuzluk:30 sıcaklık:15 sağlık:84 çevre:yağmurlu", "output": "her şey normal görünüyor etrafı incelemeliyim"}
+{"input": "enerji:52 açlık:36 susuzluk:93 sıcaklık:26 sağlık:65 çevre:sıcak", "output": "su aramalıyım, kendimi zayıf hissediyorum iyileşmeliyim"}
+{"input": "enerji:73 açlık:25 susuzluk:96 sıcaklık:20 sağlık:59 çevre:ormanlık", "output": "su aramalıyım, kendimi zayıf hissediyorum iyileşmeliyim"}
+{"input": "enerji:5 açlık:20 susuzluk:97 sıcaklık:29 sağlık:85 çevre:açık alan", "output": "su aramalıyım, dinlenmeliyim"}
+{"input": "enerji:10 açlık:100 susuzluk:95 sıcaklık:-2 sağlık:85 çevre:sessiz", "output": "yemek bulmam gerek, su aramalıyım, dinlenmeliyim, üşüyorum ısınmalıyım"}
+{"input": "enerji:43 açlık:84 susuzluk:80 sıcaklık:-3 sağlık:88 çevre:açık alan", "output": "yemek bulmam gerek, su aramalıyım, üşüyorum ısınmalıyım"}
+{"input": "enerji:43 açlık:42 susuzluk:10 sıcaklık:16 sağlık:80 çevre:sessiz", "output": "her şey normal görünüyor etrafı incelemeliyim"}
+{"input": "enerji:98 açlık:24 susuzluk:79 sıcaklık:16 sağlık:80 çevre:sessiz", "output": "su aramalıyım"}
+{"input": "enerji:8 açlık:96 susuzluk:70 sıcaklık:16 sağlık:99 çevre:sessiz", "output": "yemek bulmam gerek, dinlenmeliyim"}
+{"input": "enerji:95 açlık:43 susuzluk:89 sıcaklık:33 sağlık:62 çevre:sessiz", "output": "su aramalıyım, kendimi zayıf hissediyorum iyileşmeliyim"}
+{"input": "enerji:26 açlık:2 susuzluk:34 sıcaklık:26 sağlık:89 çevre:soğuk", "output": "dinlenmeliyim"}
+{"input": "enerji:62 açlık:62 susuzluk:88 sıcaklık:15 sağlık:58 çevre:karanlık", "output": "su aramalıyım, kendimi zayıf hissediyorum iyileşmeliyim"}
+{"input": "enerji:88 açlık:44 susuzluk:79 sıcaklık:38 sağlık:73 çevre:yağmurlu", "output": "su aramalıyım, çok sıcak gölgeye gitmeliyim"}
+{"input": "enerji:0 açlık:47 susuzluk:78 sıcaklık:1 sağlık:76 çevre:ormanlık", "output": "su aramalıyım, dinlenmeliyim, üşüyorum ısınmalıyım"}
+{"input": "enerji:24 açlık:100 susuzluk:64 sıcaklık:14 sağlık:58 çevre:karanlık", "output": "yemek bulmam gerek, dinlenmeliyim, kendimi zayıf hissediyorum iyileşmeliyim, biraz korkuyorum dikkatli olmalıyım"}
+{"input": "enerji:10 açlık:7 susuzluk:89 sıcaklık:8 sağlık:56 çevre:rüzgarlı", "output": "su aramalıyım, dinlenmeliyim, üşüyorum ısınmalıyım, kendimi zayıf hissediyorum iyileşmeliyim"}
+{"input": "enerji:64 açlık:75 susuzluk:95 sıcaklık:10 sağlık:74 çevre:sessiz", "output": "yemek bulmam gerek, su aramalıyım"}
+{"input": "enerji:3 açlık:48 susuzluk:6 sıcaklık:9 sağlık:57 çevre:soğuk", "output": "dinlenmeliyim, üşüyorum ısınmalıyım, kendimi zayıf hissediyorum iyileşmeliyim"}
+{"input": "enerji:7 açlık:48 susuzluk:82 sıcaklık:12 sağlık:95 çevre:karanlık", "output": "su aramalıyım, dinlenmeliyim"}
+{"input": "enerji:15 açlık:40 susuzluk:74 sıcaklık:0 sağlık:80 çevre:ormanlık", "output": "su aramalıyım, dinlenmeliyim, üşüyorum ısınmalıyım, biraz korkuyorum dikkatli olmalıyım"}
+{"input": "enerji:84 açlık:25 susuzluk:27 sıcaklık:29 sağlık:99 çevre:sıcak", "output": "her şey normal görünüyor etrafı incelemeliyim"}
+{"input": "enerji:82 açlık:7 susuzluk:0 sıcaklık:6 sağlık:95 çevre:rüzgarlı", "output": "üşüyorum ısınmalıyım"}
+{"input": "enerji:4 açlık:25 susuzluk:89 sıcaklık:13 sağlık:68 çevre:rüzgarlı", "output": "su aramalıyım, dinlenmeliyim, kendimi zayıf hissediyorum iyileşmeliyim"}
+{"input": "enerji:66 açlık:99 susuzluk:93 sıcaklık:15 sağlık:75 çevre:sıcak", "output": "yemek bulmam gerek, su aramalıyım"}
+{"input": "enerji:7 açlık:65 susuzluk:67 sıcaklık:-1 sağlık:78 çevre:rüzgarlı", "output": "dinlenmeliyim, üşüyorum ısınmalıyım"}
+{"input": "enerji:45 açlık:29 susuzluk:82 sıcaklık:40 sağlık:53 çevre:soğuk", "output": "su aramalıyım, çok sıcak gölgeye gitmeliyim, kendimi zayıf hissediyorum iyileşmeliyim"}
+{"input": "enerji:47 açlık:42 susuzluk:75 sıcaklık:22 sağlık:95 çevre:açık alan", "output": "su aramalıyım"}
+{"input": "enerji:57 açlık:14 susuzluk:70 sıcaklık:6 sağlık:91 çevre:sessiz", "output": "üşüyorum ısınmalıyım"}
+{"input": "enerji:90 açlık:100 susuzluk:92 sıcaklık:39 sağlık:77 çevre:açık alan", "output": "yemek bulmam gerek, su aramalıyım, çok sıcak gölgeye gitmeliyim, burada güvende hissediyorum"}
+{"input": "enerji:98 açlık:86 susuzluk:96 sıcaklık:24 sağlık:58 çevre:yağmurlu", "output": "yemek bulmam gerek, su aramalıyım, kendimi zayıf hissediyorum iyileşmeliyim"}
+{"input": "enerji:59 açlık:83 susuzluk:54 sıcaklık:31 sağlık:93 çevre:sıcak", "output": "yemek bulmam gerek"}
+{"input": "enerji:88 açlık:81 susuzluk:31 sıcaklık:25 sağlık:52 çevre:soğuk", "output": "yemek bulmam gerek, kendimi zayıf hissediyorum iyileşmeliyim"}
+{"input": "enerji:72 açlık:38 susuzluk:63 sıcaklık:-1 sağlık:64 çevre:sıcak", "output": "üşüyorum ısınmalıyım, kendimi zayıf hissediyorum iyileşmeliyim"}
+{"input": "enerji:94 açlık:87 susuzluk:95 sıcaklık:40 sağlık:71 çevre:yağmurlu", "output": "yemek bulmam gerek, su aramalıyım, çok sıcak gölgeye gitmeliyim"}
+{"input": "enerji:38 açlık:37 susuzluk:53 sıcaklık:14 sağlık:93 çevre:yağmurlu", "output": "her şey normal görünüyor etrafı incelemeliyim"}
+{"input": "enerji:42 açlık:97 susuzluk:31 sıcaklık:29 sağlık:75 çevre:açık alan", "output": "yemek bulmam gerek, burada güvende hissediyorum"}
+{"input": "enerji:41 açlık:46 susuzluk:47 sıcaklık:4 sağlık:79 çevre:yağmurlu", "output": "üşüyorum ısınmalıyım"}
+{"input": "enerji:61 açlık:92 susuzluk:51 sıcaklık:27 sağlık:70 çevre:rüzgarlı", "output": "yemek bulmam gerek"}
+{"input": "enerji:98 açlık:74 susuzluk:24 sıcaklık:10 sağlık:71 çevre:sıcak", "output": "yemek bulmam gerek"}
+{"input": "enerji:97 açlık:21 susuzluk:5 sıcaklık:10 sağlık:67 çevre:yağmurlu", "output": "kendimi zayıf hissediyorum iyileşmeliyim"}
+{"input": "enerji:4 açlık:45 susuzluk:25 sıcaklık:-1 sağlık:93 çevre:soğuk", "output": "dinlenmeliyim, üşüyorum ısınmalıyım"}
+{"input": "enerji:41 açlık:67 susuzluk:100 sıcaklık:6 sağlık:58 çevre:yağmurlu", "output": "su aramalıyım, üşüyorum ısınmalıyım, kendimi zayıf hissediyorum iyileşmeliyim"}
+{"input": "enerji:85 açlık:27 susuzluk:87 sıcaklık:24 sağlık:61 çevre:açık alan", "output": "su aramalıyım, kendimi zayıf hissediyorum iyileşmeliyim"}
+{"input": "enerji:81 açlık:68 susuzluk:36 sıcaklık:-3 sağlık:75 çevre:rüzgarlı", "output": "üşüyorum ısınmalıyım"}
+{"input": "enerji:56 açlık:75 susuzluk:33 sıcaklık:33 sağlık:73 çevre:rüzgarlı", "output": "yemek bulmam gerek"}
+{"input": "enerji:37 açlık:34 susuzluk:43 sıcaklık:22 sağlık:72 çevre:soğuk", "output": "her şey normal görünüyor etrafı incelemeliyim"}
+{"input": "enerji:56 açlık:89 susuzluk:33 sıcaklık:19 sağlık:63 çevre:açık alan", "output": "yemek bulmam gerek, kendimi zayıf hissediyorum iyileşmeliyim"}
+{"input": "enerji:99 açlık:29 susuzluk:8 sıcaklık:36 sağlık:87 çevre:açık alan", "output": "çok sıcak gölgeye gitmeliyim, burada güvende hissediyorum"}
+{"input": "enerji:17 açlık:73 susuzluk:51 sıcaklık:10 sağlık:72 çevre:rüzgarlı", "output": "yemek bulmam gerek, dinlenmeliyim"}
+{"input": "enerji:16 açlık:57 susuzluk:62 sıcaklık:18 sağlık:99 çevre:rüzgarlı", "output": "dinlenmeliyim"}
+{"input": "enerji:50 açlık:66 susuzluk:15 sıcaklık:12 sağlık:92 çevre:açık alan", "output": "her şey normal görünüyor etrafı incelemeliyim"}
+{"input": "enerji:86 açlık:23 susuzluk:24 sıcaklık:2 sağlık:89 çevre:sessiz", "output": "üşüyorum ısınmalıyım"}
+{"input": "enerji:27 açlık:0 susuzluk:76 sıcaklık:34 sağlık:80 çevre:karanlık", "output": "su aramalıyım, dinlenmeliyim"}
+{"input": "enerji:33 açlık:86 susuzluk:74 sıcaklık:28 sağlık:76 çevre:rüzgarlı", "output": "yemek bulmam gerek, su aramalıyım"}
+{"input": "enerji:16 açlık:84 susuzluk:90 sıcaklık:8 sağlık:59 çevre:sıcak", "output": "yemek bulmam gerek, su aramalıyım, dinlenmeliyim, üşüyorum ısınmalıyım, kendimi zayıf hissediyorum iyileşmeliyim"}
+{"input": "enerji:27 açlık:30 susuzluk:90 sıcaklık:27 sağlık:100 çevre:karanlık", "output": "su aramalıyım, dinlenmeliyim"}
+{"input": "enerji:34 açlık:80 susuzluk:91 sıcaklık:17 sağlık:61 çevre:ormanlık", "output": "yemek bulmam gerek, su aramalıyım, kendimi zayıf hissediyorum iyileşmeliyim, biraz korkuyorum dikkatli olmalıyım"}
+{"input": "enerji:96 açlık:7 susuzluk:69 sıcaklık:-3 sağlık:73 çevre:sıcak", "output": "üşüyorum ısınmalıyım"}
+{"input": "enerji:84 açlık:22 susuzluk:41 sıcaklık:24 sağlık:100 çevre:sessiz", "output": "her şey normal görünüyor etrafı incelemeliyim"}
+{"input": "enerji:87 açlık:67 susuzluk:17 sıcaklık:17 sağlık:90 çevre:yağmurlu", "output": "her şey normal görünüyor etrafı incelemeliyim"}
+{"input": "enerji:84 açlık:58 susuzluk:8 sıcaklık:4 sağlık:60 çevre:yağmurlu", "output": "üşüyorum ısınmalıyım, kendimi zayıf hissediyorum iyileşmeliyim"}
+{"input": "enerji:93 açlık:23 susuzluk:21 sıcaklık:7 sağlık:86 çevre:rüzgarlı", "output": "üşüyorum ısınmalıyım"}
+{"input": "enerji:24 açlık:19 susuzluk:97 sıcaklık:23 sağlık:80 çevre:ormanlık", "output": "su aramalıyım, dinlenmeliyim"}
+{"input": "enerji:30 açlık:33 susuzluk:43 sıcaklık:-2 sağlık:94 çevre:sessiz", "output": "üşüyorum ısınmalıyım"}
+{"input": "enerji:16 açlık:87 susuzluk:40 sıcaklık:10 sağlık:76 çevre:yağmurlu", "output": "yemek bulmam gerek, dinlenmeliyim"}
+{"input": "enerji:98 açlık:63 susuzluk:35 sıcaklık:20 sağlık:68 çevre:sessiz", "output": "kendimi zayıf hissediyorum iyileşmeliyim"}
+{"input": "enerji:97 açlık:33 susuzluk:19 sıcaklık:23 sağlık:67 çevre:sessiz", "output": "kendimi zayıf hissediyorum iyileşmeliyim"}
+{"input": "enerji:56 açlık:53 susuzluk:90 sıcaklık:2 sağlık:84 çevre:yağmurlu", "output": "su aramalıyım, üşüyorum ısınmalıyım"}
+{"input": "enerji:15 açlık:50 susuzluk:86 sıcaklık:5 sağlık:53 çevre:soğuk", "output": "su aramalıyım, dinlenmeliyim, üşüyorum ısınmalıyım, kendimi zayıf hissediyorum iyileşmeliyim"}
+{"input": "enerji:51 açlık:89 susuzluk:2 sıcaklık:9 sağlık:59 çevre:sıcak", "output": "yemek bulmam gerek, üşüyorum ısınmalıyım, kendimi zayıf hissediyorum iyileşmeliyim"}
+{"input": "enerji:91 açlık:50 susuzluk:63 sıcaklık:36 sağlık:63 çevre:soğuk", "output": "çok sıcak gölgeye gitmeliyim, kendimi zayıf hissediyorum iyileşmeliyim"}
+{"input": "enerji:49 açlık:16 susuzluk:55 sıcaklık:23 sağlık:82 çevre:soğuk", "output": "her şey normal görünüyor etrafı incelemeliyim"}
+{"input": "enerji:16 açlık:6 susuzluk:85 sıcaklık:40 sağlık:78 çevre:sıcak", "output": "su aramalıyım, dinlenmeliyim, çok sıcak gölgeye gitmeliyim"}
+{"input": "enerji:19 açlık:56 susuzluk:52 sıcaklık:34 sağlık:99 çevre:ormanlık", "output": "dinlenmeliyim, biraz korkuyorum dikkatli olmalıyım"}
+{"input": "enerji:15 açlık:26 susuzluk:56 sıcaklık:9 sağlık:56 çevre:açık alan", "output": "dinlenmeliyim, üşüyorum ısınmalıyım, kendimi zayıf hissediyorum iyileşmeliyim"}
+{"input": "enerji:36 açlık:7 susuzluk:1 sıcaklık:-3 sağlık:86 çevre:açık alan", "output": "üşüyorum ısınmalıyım, burada güvende hissediyorum"}
+{"input": "enerji:36 açlık:25 susuzluk:95 sıcaklık:18 sağlık:80 çevre:ormanlık", "output": "su aramalıyım"}
+{"input": "enerji:22 açlık:22 susuzluk:82 sıcaklık:6 sağlık:89 çevre:sıcak", "output": "su aramalıyım, dinlenmeliyim, üşüyorum ısınmalıyım"}
+{"input": "enerji:12 açlık:55 susuzluk:97 sıcaklık:25 sağlık:79 çevre:soğuk", "output": "su aramalıyım, dinlenmeliyim"}
+{"input": "enerji:40 açlık:70 susuzluk:63 sıcaklık:24 sağlık:56 çevre:sıcak", "output": "kendimi zayıf hissediyorum iyileşmeliyim"}
+{"input": "enerji:88 açlık:91 susuzluk:7 sıcaklık:28 sağlık:69 çevre:sıcak", "output": "yemek bulmam gerek, kendimi zayıf hissediyorum iyileşmeliyim"}
+{"input": "enerji:25 açlık:64 susuzluk:41 sıcaklık:8 sağlık:77 çevre:ormanlık", "output": "dinlenmeliyim, üşüyorum ısınmalıyım, biraz korkuyorum dikkatli olmalıyım"}
