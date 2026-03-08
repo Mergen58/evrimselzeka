@@ -1,0 +1,12 @@
+[
+  {
+    "day": 1,
+    "alive": 62,
+    "messages": 200
+  },
+  {
+    "day": 2,
+    "alive": 0,
+    "messages": 0
+  }
+]

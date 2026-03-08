@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Dynmap-Style Live Map</title>
+    <style>
+      :root {
+        --bg: #0b1b1f;
+        --panel: #fefcf7;
+        --ink: #1a202c;
+        --muted: #718096;
+        --border: #1f2a30;
+      }
+      body {
+        margin: 0;
+        font-family: "Trebuchet MS", "Georgia", serif;
+        background: radial-gradient(circle at 30% 20%, #17323a 0%, #0b1b1f 55%, #081418 100%);
+        color: var(--ink);
+        display: flex;
+        height: 100vh;
+      }
+      #map {
+        flex: 1;
+        position: relative;
+        padding: 12px;
+      }
+      #panel {
+        width: 360px;
+        border-left: 1px solid var(--border);
+        background: var(--panel);
+        padding: 12px;
+        overflow: auto;
+      }
+      canvas {
+        background: #0b1b1f;
+        border: 1px solid #22333b;
+        border-radius: 10px;
+      }
+      pre {
+        font-size: 12px;
+        color: var(--ink);
+        white-space: pre-wrap;
+      }
+      .muted { color: var(--muted); }
+    </style>
+  </head>
+  <body>
+    <div id="map">
+      <canvas id="c" width="800" height="600"></canvas>
+    </div>
+    <div id="panel">
+      <div id="meta"></div>
+      <pre id="info"></pre>
+      <div class="muted">Kaynak: viz_state.json</div>
+    </div>
+
+    <script>
+      const GROUP_COLORS = ["#2b6cb0", "#38a169", "#c05621", "#805ad5"];
+      const ACTION_COLORS = {
+        water: "#00a3c4",
+        food: "#2f855a",
+        rest: "#718096",
+        warmth: "#dd6b20",
+        shade: "#2d3748",
+        heal: "#e53e3e",
+        explore: "#d69e2e",
+        gather: "#68d391",
+        craft: "#9f7aea",
+        build: "#ed8936",
+        socialize: "#f56565",
+        message: "#ed64a6",
+      };
+
+      const REGION_TINT = ["#214f2e", "#4a4b1d", "#4a3b2d", "#1d4151"];
+
+      const canvas = document.getElementById("c");
+      const ctx = canvas.getContext("2d");
+      let lastMap = {w: 80, h: 60, region_w: 40, region_h: 30};
+
+      function drawGrid(map, regionStock) {
+        const cellW = canvas.width / map.w;
+        const cellH = canvas.height / map.h;
+
+        // base background
+        ctx.fillStyle = "#0b1b1f";
+        ctx.fillRect(0, 0, canvas.width, canvas.height);
+
+        // regions tint
+        for (let r = 0; r < 4; r++) {
+          const rx = (r % 2) * map.region_w;
+          const ry = Math.floor(r / 2) * map.region_h;
+          const x = rx * cellW;
+          const y = ry * cellH;
+          ctx.fillStyle = REGION_TINT[r % REGION_TINT.length];
+          ctx.globalAlpha = 0.45;
+          ctx.fillRect(x, y, map.region_w * cellW, map.region_h * cellH);
+          ctx.globalAlpha = 1.0;
+        }
+
+        // grid lines
+        ctx.strokeStyle = "rgba(255,255,255,0.05)";
+        for (let x = 0; x <= map.w; x++) {
+          ctx.beginPath();
+          ctx.moveTo(x * cellW, 0);
+          ctx.lineTo(x * cellW, canvas.height);
+          ctx.stroke();
+        }
+        for (let y = 0; y <= map.h; y++) {
+          ctx.beginPath();
+          ctx.moveTo(0, y * cellH);
+          ctx.lineTo(canvas.width, y * cellH);
+          ctx.stroke();
+        }
+
+        // region labels
+        ctx.fillStyle = "rgba(255,255,255,0.6)";
+        ctx.font = "14px Trebuchet MS";
+        ctx.fillText("REGION 0", 12, 18);
+        ctx.fillText("REGION 1", canvas.width / 2 + 12, 18);
+        ctx.fillText("REGION 2", 12, canvas.height / 2 + 18);
+        ctx.fillText("REGION 3", canvas.width / 2 + 12, canvas.height / 2 + 18);
+      }
+
+      function drawAgents(map, agents) {
+        const cellW = canvas.width / map.w;
+        const cellH = canvas.height / map.h;
+        for (const a of agents) {
+          const [x, y] = a.pos || [0, 0];
+          const px = x * cellW + cellW * 0.5;
+          const py = y * cellH + cellH * 0.5;
+          ctx.fillStyle = GROUP_COLORS[a.group % GROUP_COLORS.length];
+          ctx.strokeStyle = ACTION_COLORS[a.action] || "#ffffff";
+          ctx.lineWidth = 1;
+          ctx.beginPath();
+          ctx.arc(px, py, Math.max(2, Math.min(cellW, cellH) * 0.35), 0, Math.PI * 2);
+          ctx.fill();
+          ctx.stroke();
+        }
+      }
+
+      async function tick() {
+        try {
+          const res = await fetch("viz_state.json?_=" + Date.now());
+          if (!res.ok) return;
+          const data = await res.json();
+
+          lastMap = data.map || lastMap;
+          drawGrid(lastMap, data.region_stock || []);
+          drawAgents(lastMap, data.agents || []);
+
+          const meta = document.getElementById("meta");
+          meta.innerHTML = `<h2>Day ${data.day}</h2><div class="muted">Alive: ${data.alive}</div>`;
+
+          const info = [
+            "World Stock:",
+            JSON.stringify(data.world_stock, null, 2),
+            "",
+            "Build Status:",
+            JSON.stringify(data.build_status || {}, null, 2),
+            "",
+            "Region Stock:",
+            JSON.stringify(data.region_stock, null, 2),
+            "",
+            "Msg Board:",
+            JSON.stringify(data.msg_board, null, 2),
+            "",
+            "Action Counts:",
+            JSON.stringify(data.action_counts, null, 2),
+          ].join("\\n");
+          document.getElementById("info").textContent = info;
+        } catch (e) {
+          // ignore
+        }
+      }
+
+      setInterval(tick, 500);
+      tick();
+    </script>
+  </body>
+</html>
